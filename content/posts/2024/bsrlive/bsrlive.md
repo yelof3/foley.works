@@ -12,6 +12,7 @@ keywords:
     - bsr live
     - bsrlive
     - brown student and community radio
+    - college radio
 ---
 
 With bittersweet emotions, after 12 years of DJing/programming, I recently left Brown Student and Community Radio, aka BSR Live.
@@ -39,6 +40,3 @@ There were numerous other reasons why it was clear my time at BSR was over, but 
 I have so many good memories and lasting friendships that resulted from volunteering at BSR Live over the years. I'll have to scrape an old drive for some better images, but here are a few to get started. 
 
 ![bsr-live](/images/greg-stairs-closeup.jpg)
-
-
-
