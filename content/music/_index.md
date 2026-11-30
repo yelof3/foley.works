@@ -4,7 +4,7 @@ image: "/path/to/image.png"
 type: "page"
 ---
 
-I'm pretty good at mixing uinique music together, and did so for many years on public freeform radio. As a result of that, I met and became friends with a handful of amazing producers and/or label owners who gave me a shot at a remix or two, where I found out I'm definitely an amateur remixer/producer. 
+I've mixed uinique music together for many years as a DJ on public freeform radio, and some of those mixes are below. During that time I met and became friends with a handful of amazing producers and/or label owners who gave me a shot at a remix or two, and you can find those below as well. 
 
 Below is a sample of some of my musical creations. To see what I've been listening to lately, [go here](https://foley.works/listening "link to listening page").
 

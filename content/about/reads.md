@@ -15,6 +15,8 @@ Occasionally, I'll read a book. They're mostly about modern physics, although oc
 
 - *Michael Pollan: How to Change Your Mind*
 
+- *Cal Newport: Digital Minimalism*
+
 ## 2026
 
 - *Louisa Gilder: The Age of Entanglement*

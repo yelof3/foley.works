@@ -1,1 +1,26 @@
-{"static":{"images":{"hm.png":{"title":"","caption":"screenshot from a Bagel Boy video, with a head saying 'hm'","alt":"bagel boy character saying 'hm'"},"pi-hole.jpg":{"title":"","caption":"","alt":"pi-hole setup"},"bsrlive-square.jpg":{"title":"","caption":"","alt":"BSR Live banner"},"pwnagotchi.jpg":{"title":"","caption":"","alt":"pwnagotchi"}}}}
+{
+  "static": {
+    "images": {
+      "bsrlive-square.jpg": {
+        "alt": "BSR Live banner",
+        "caption": "",
+        "title": ""
+      },
+      "hm.png": {
+        "alt": "bagel boy character saying 'hm'",
+        "caption": "screenshot from a Bagel Boy video, with a head saying 'hm'",
+        "title": ""
+      },
+      "pi-hole.jpg": {
+        "alt": "pi-hole setup",
+        "caption": "",
+        "title": ""
+      },
+      "pwnagotchi.jpg": {
+        "alt": "pwnagotchi",
+        "caption": "",
+        "title": ""
+      }
+    }
+  }
+}
