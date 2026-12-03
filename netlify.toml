@@ -2,3 +2,7 @@
 GO_VERSION = "1.24.2"
 HUGO_VERSION = "0.150.0"
 NODE_VERSION = "22"
+
+[[edge_functions]]
+function = "block-bots"
+path = "/*"
