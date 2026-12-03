@@ -32,10 +32,3 @@ I didn't want to trash my 'real' camera by bringing it out to the alkaline dust 
 ![Colossus by Zachary Coffin, 2005](/images/colossus.jpg)
 
 ![Colossus by Zachary Coffin, 2005](/images/colossus_closeup.jpg)
-
-
-
-
-
-
-

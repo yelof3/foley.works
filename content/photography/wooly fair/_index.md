@@ -10,7 +10,4 @@ url: /photography/wooly-fair
 
 ![Moth in Motion installation](/images/moths-and-lights.png)
 
-
-
-
-
+![Sam and Gil in Woolytown video](/images/gil-car-700.jpg)
