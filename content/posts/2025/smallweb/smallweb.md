@@ -26,7 +26,7 @@ I had to look into the term, and found that it describes (for the most part) sma
 > *I believe that small websites are compelling aesthetically, but are also important to help us resist selling our souls to large tech companies. In this essay I present a vision for the “small web” as well as the small software and architectures that power it.*
 
 ## What the Small Web Means to Me
-Ben's definition of the small web is largely focused on small footprint. While I'm on board with everything there, when I think of the small web my brain immediately goes to an earlier time when link building on websites and blogs was much more prevalent, and important (and when sites were smaller, too). 
+Ben's vision of the small web is largely focused on small footprint. While I'm on board with everything there, when I think of the small web my brain immediately goes to an earlier time when link building on websites and blogs was much more prevalent, and important (and when sites were smaller, too). 
 
 When I first started accessing the internet, circa 1993-94, it was wide [open](https://movementforanopenweb.com "link to Movement for an Open Web website") but pretty small, and very wild wild west-y. It had yet to be vastly consumerized, and unless you had the chops, it was rather difficult to create a website and put it live on the internet. I certainly didn't have the chops back then. 
 
@@ -52,7 +52,7 @@ Similarly to those blogs, another big part of my idea of the small web are all o
 [Static websites](https://foley.works/hugo-static-site-generator/ "link to Hugo blog post"), like the one you're on now, are certainly a big part of the small web culture. They are bare bones, lightweight, lightning quick, and outside of the purview of large CMS companies such as Wordpress or Squarespace. If you're looking for a rippin' fast personal site, I'd recommend popular static site generators like Hugo and Jeckyll.
 
 ## Hurdles of Joining the Small Web
-Why don't more people join this 'small web' Shangri La? I see a few major hurdles preventing that from happening. 
+Why don't more people join this 'small web' movement? I see a few major hurdles preventing that from happening. 
 
 ### *Ramping Up*
 It does take a (very learnable) set of skills to set up a personal spot on the internet that isn't attached to a massive tech company. One of the big appeals to social media platforms is that they avoid the requirement of learning those skills altogether. But I think these are skills worth having! I personally don't want to feel like I'm teathered to one or two companies who make their money off of my data and engagement. Especially when we've seen [to what extent](https://www.amnesty.org/en/latest/news/2022/09/myanmar-facebooks-systems-promoted-violence-against-rohingya-meta-owes-reparations-new-report/ "link to Amnesty International article about the 2017 atrocities in Myanmar") these social media companies are willing to do to capitalize on our engagement for their shareholders. 
