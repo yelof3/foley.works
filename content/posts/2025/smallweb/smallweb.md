@@ -26,7 +26,7 @@ I had to look into the term, and found that it describes (for the most part) sma
 > *I believe that small websites are compelling aesthetically, but are also important to help us resist selling our souls to large tech companies. In this essay I present a vision for the “small web” as well as the small software and architectures that power it.*
 
 ## What the Small Web Means to Me
-Ben's vision of the small web is largely focused on small footprint. While I'm on board with everything there, when I think of the small web my brain immediately goes to an earlier time when link building on websites and blogs was much more prevalent, and important (and when sites were smaller, too). 
+Ben's vision of the small web is largely focused on small footprint. While I'm on board with everything there, when I think of the small web my brain immediately goes to an earlier time when link building on websites and blogs was much more prevalent and important (and when sites were smaller, too). 
 
 When I first started accessing the internet, circa 1993-94, it was wide [open](https://movementforanopenweb.com "link to Movement for an Open Web website") but pretty small, and very wild wild west-y. It had yet to be vastly consumerized, and unless you had the chops, it was rather difficult to create a website and put it live on the internet. I certainly didn't have the chops back then. 
 
@@ -63,7 +63,7 @@ On the social media side of things, I have to admit that it *is* a bit easier to
 It's tough spreading the word about small web alternatives without a marketing budget! Often times these alternatives are non-profit organizations or otherwise collections of regular folk joining together to build a great platform. So the marketing dollars are slim to none, and of course that's tough to bring to an advertising marketplace where Facebook/Meta, for example, is spending billions annually on advertising. 
 
 ### *Apathy*
-I'll be the first to admit, this little passion of mine is 'a weird hill to die on'. Most people, including all of my local friends, really don't care about distancing themselves from tech giants. And I'm not blaming them- these platforms do the trick for them, and it's where people are. Nor do they care about static websites. I bet they think I'm at best weird, and at worst anti-social for caring about these things. 
+I'll be the first to admit, this little passion of mine is 'a weird hill to die on'. Most people, including all of my local friends, really don't care about distancing themselves from the big platforms. And I'm not blaming them- these platforms do the trick for them, and it's where people are. Nor do they care about static websites. I bet they think I'm at best weird, and at worst anti-social for caring about these things. 
 
 There's also apathy with younger internet users. When I talk to my daughter about having her own, non tech giant place on the web for herself, she looks at my like I have three heads. My guess is that I'd likely get the same reaction from anyone under 45. 
 
@@ -96,4 +96,4 @@ It'll always be an uphill battle, but I'd love to convince a friend or two to co
 
 It's not for everyone. On the website end of things, I'm not building out a static site for a client or friend if they need an ecommerce site with more complex form integrations and an ecommerce platform integration like Shopify. But I would recommend static websites for anyone who's looking to set up a smaller, rather basic personal site like the one that you're on now. Minimal coding is needed, and I think the benefits far outweigh the disadvantages. 
 
-On the social media side of things, I personally think that *everyone* should be using social media platforms built with the ActivityPub protocol, like Mastodon, Pixelfed, etc. Places that make up the fediverse. I truly believe that the only people who wouldn't love it are people who really enjoy getting advertisements and unrequested viewbait on their timelines, and who don't mind being under a corporate umbrella.
+On the social media side of things, I personally think that *everyone* should be using social media platforms built with the ActivityPub protocol, like Mastodon, Pixelfed, etc. Places that make up the [Fediverse](https://fediverse.info "link to fediverse.info"). Social media made by teams of regular folks, outside of corporate structure, and without financial motivations. It's social media without advertisements or unrequested viewbait on timelines. Tough to not prefer it over the slop that my timeline is subjected to on mainstream social media platforms.
