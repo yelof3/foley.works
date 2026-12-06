@@ -13,6 +13,7 @@ tags:
 url: /small-web
 keywords:
     - small web
+    - static websites
 ---
 
 As I detailed in my [about](https://foley.works/about/ "link to about page") page, this static site was born from the ashes of my Wordpress website. I've been slowly editing it and adding additional content over the last six months or so, and it's been a joy.
