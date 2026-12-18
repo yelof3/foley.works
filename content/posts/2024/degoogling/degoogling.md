@@ -4,7 +4,9 @@ date: 2024-07-05
 description: "I've been degoogling! Or, replacing Google apps with alternatives. Here's a summary of changes I've made so far."
 image: "/images/google-we-own-your-identity.jpg"
 type: "post"
-tags: ["blog"]
+tags:
+    - blog
+    - degoogling
 url: /degoogling 
 ---
 
@@ -48,9 +50,9 @@ So, I’ve been degoogling! Here’s where I’ve moved my business so far:
 - *Google Authenticator -> Aegis*
 - *Google Chrome -> Firefox -> Vivaldi*
 - *Google Play -> F-Droid*
+- *Google Android -> Graphene OS*
 - *to be continued..*
 
 I invite you to join me, if you find yourself over-reliant on Google products and with the same concerns that I’ve had.
 
 Degoogling may be intimidating at first, especially with programs like Authenticator and Google Play, but tackling little bits at a time makes it quite an easy, manageable migration away from Google reliance.
-

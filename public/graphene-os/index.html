@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en"><head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <style>
+        :root {
+            --accent-color: #6666ff;
+            --font-size: 1.1rem;
+        }
+    </style>
+
+    
+    
+    
+    
+    
+    
+
+    
+    <title>Graphene OS</title>
+    <meta name="description" content="My degoogling intensifies! A quick breakdown of my experience deploying Graphene OS">
+    <meta name="keywords" content='GrapheneOS, blog, degoogling'>
+
+    <meta property="og:url" content="http://localhost:1313/graphene-os/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Graphene OS">
+    <meta property="og:description" content="My degoogling intensifies! A quick breakdown of my experience deploying Graphene OS">
+    <meta property="og:image" content="http://localhost:1313/images/movingblocks.png">
+    <meta property="og:image:secure_url" content="http://localhost:1313/images/movingblocks.png">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Graphene OS">
+    <meta name="twitter:description" content="My degoogling intensifies! A quick breakdown of my experience deploying Graphene OS">
+    <meta property="twitter:domain" content="http://localhost:1313/graphene-os/">
+    <meta property="twitter:url" content="http://localhost:1313/graphene-os/">
+    <meta name="twitter:image" content="http://localhost:1313/images/movingblocks.png">
+
+    
+    <link rel="canonical" href="http://localhost:1313/graphene-os/">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    
+    
+    <link rel="stylesheet" type="text/css" href="/css/normalize.min.css" media="print">
+
+    
+    <link rel="stylesheet" type="text/css" href="/css/main.min.css">
+
+    
+    <link id="dark-theme" rel="stylesheet" href="/css/dark.min.css">
+
+    
+    <script src="/js/bundle.min.70293498aa96b2dbb767ec11a622eb2266d8fc37a0fff88233a82952e3c72b15.js" integrity="sha256-cCk0mKqWstu3Z&#43;wRpiLrImbY/Deg//iCM6gpUuPHKxU="></script>
+
+    
+    
+
+<script type="text/javascript">
+  window.heapReadyCb=window.heapReadyCb||[],window.heap=window.heap||[],heap.load=function(e,t){window.heap.envId=e,window.heap.clientConfig=t=t||{},window.heap.clientConfig.shouldFetchServerConfig=!1;var a=document.createElement("script");a.type="text/javascript",a.async=!0,a.src="https://cdn.us.heap-api.com/config/"+e+"/heap_config.js";var r=document.getElementsByTagName("script")[0];r.parentNode.insertBefore(a,r);var n=["init","startTracking","stopTracking","track","resetIdentity","identify","getSessionId","getUserId","getIdentity","addUserProperties","addEventProperties","removeEventProperty","clearEventProperties","addAccountProperties","addAdapter","addTransformer","addTransformerFn","onReady","addPageviewProperties","removePageviewProperty","clearPageviewProperties","trackPageview"],i=function(e){return function(){var t=Array.prototype.slice.call(arguments,0);window.heapReadyCb.push({name:e,fn:function(){heap[e]&&heap[e].apply(heap,t)}})}};for(var p=0;p<n.length;p++)heap[n[p]]=i(n[p])};
+  heap.load("3635405329");
+</script>  
+</head>
+
+
+<link rel="stylesheet" href="http://localhost:1313/css/custom.css">
+<body>
+        <script>
+            
+            setThemeByUserPref();
+        </script><header class="header">
+    <nav class="header-nav">
+
+        
+        <div class="avatar">
+            <a href="http://localhost:1313/">
+                <img src='/images/orangephoto.jpg' alt="avatar">
+            </a>
+        </div>
+        
+
+        <div class="nav-title">
+            <a class="nav-brand" href="http://localhost:1313/">foley.works</a>
+        </div>
+
+        <div class="nav-links">
+            
+            <div class="nav-link">
+                <a href="http://localhost:1313/" aria-label="" > Home </a>
+            </div>
+            
+            <div class="nav-link">
+                <a href="http://localhost:1313/about" aria-label="" > About </a>
+            </div>
+            
+            <div class="nav-link">
+                <a href="http://localhost:1313/music/" aria-label="" > Music </a>
+            </div>
+            
+            <div class="nav-link">
+                <a href="http://localhost:1313/electronics/" aria-label="" > Electronics </a>
+            </div>
+            
+            <div class="nav-link">
+                <a href="http://localhost:1313/posts/" aria-label="" > Posts </a>
+            </div>
+            
+            <div class="nav-link">
+                <a href="http://localhost:1313/tags/" aria-label="" > Tags/Links </a>
+            </div>
+            
+            <div class="nav-link">
+                <a href="http://localhost:1313/posts/index.xml" aria-label="" ><span data-feather='rss'></span>  </a>
+            </div>
+            
+
+            <span class="nav-icons-divider"></span>
+            <div class="nav-link dark-theme-toggle">
+                <span class="sr-only dark-theme-toggle-screen-reader-target">theme</span>
+                <a aria-hidden="true" role="switch">
+                    <span class="theme-toggle-icon" data-feather="moon"></span>
+                </a>
+            </div>
+
+            <div class="nav-link" id="hamburger-menu-toggle">
+                <span class="sr-only hamburger-menu-toggle-screen-reader-target">menu</span>
+                <a aria-checked="false" aria-labelledby="hamburger-menu-toggle" id="hamburger-menu-toggle-target" role="switch">
+                    <span data-feather="menu"></span>
+                </a>
+            </div>
+
+            
+            <ul class="nav-hamburger-list visibility-hidden">
+                
+                <li class="nav-item">
+                    <a href="http://localhost:1313/" > Home </a>
+                </li>
+                
+                <li class="nav-item">
+                    <a href="http://localhost:1313/about" > About </a>
+                </li>
+                
+                <li class="nav-item">
+                    <a href="http://localhost:1313/music/" > Music </a>
+                </li>
+                
+                <li class="nav-item">
+                    <a href="http://localhost:1313/electronics/" > Electronics </a>
+                </li>
+                
+                <li class="nav-item">
+                    <a href="http://localhost:1313/posts/" > Posts </a>
+                </li>
+                
+                <li class="nav-item">
+                    <a href="http://localhost:1313/tags/" > Tags/Links </a>
+                </li>
+                
+                <li class="nav-item">
+                    <a href="http://localhost:1313/posts/index.xml" ><span data-feather='rss'></span>  </a>
+                </li>
+                
+                <li class="nav-item dark-theme-toggle">
+                    <span class="sr-only dark-theme-toggle-screen-reader-target">theme</span>
+                    <a role="switch">
+                        <span class="theme-toggle-icon" data-feather="moon"></span>
+                    </a>
+                </li>
+            </ul>
+
+        </div>
+    </nav>
+</header>
+<main id="content">
+    <div class="post container">
+    <div class="post-header-section">
+        <h1>Graphene OS</h1>
+
+        
+
+        
+	
+	
+	
+	
+        
+
+	
+
+	
+
+	
+          <small role="doc-subtitle">My degoogling intensifies! A quick breakdown of my experience deploying Graphene OS</small>
+	
+
+	
+          <p class="post-date">
+              
+
+              November 10, 2026
+
+              
+          </p>
+	
+
+        <ul class="post-tags">
+          
+           
+             <li class="post-tag"><a href="http://localhost:1313/tags/grapheneos">GrapheneOS</a></li>
+           
+         
+           
+             <li class="post-tag"><a href="http://localhost:1313/tags/blog">blog</a></li>
+           
+         
+           
+             <li class="post-tag"><a href="http://localhost:1313/tags/degoogling">degoogling</a></li>
+           
+         
+        </ul>
+    </div>
+
+    <div class="post-content">
+        <h2 id="goodbye-adroid-os-hello-graphene-os">Goodbye Adroid OS, Hello Graphene OS!</h2>
+<img src="/images/graphene-os-boot.jpg" alt="Graphene OS screen while booting up" width="700" height="700">
+<p>You might be wondering why that image is so poor. The reason is because the picture was taken from my smashed up Pixel 3a.</p>
+<p>Anyway, here&rsquo;s a bit from their website:</p>
+<blockquote>
+<p><em><a href="https://grapheneos.org" title="link to graphene os website">GrapheneOS</a> is a privacy and security focused mobile OS with Android app compatibility developed as a non-profit open source project. It&rsquo;s focused on the research and development of privacy and security technology including substantial improvements to sandboxing, exploit mitigations and the permission model. It was founded in 2014 and was formerly known as CopperheadOS.</em></p></blockquote>
+<p>Spend enough time peering into online privacy circles or looking into degoogling your life and you&rsquo;ll hear about projects like GrapheneOS. I&rsquo;ve been focused on degoogling my life, and have always tried to be deliberate in chosing software with respects to my privacy, so looking into Graphene OS was a natural move for me.</p>
+<h2 id="my-process">My Process</h2>
+<p>After I decided this was a project I wanted to do, I dragged my feet a bit with getting a new phone. That&rsquo;s because Verizon offered to send me a Pixel 11 Pro for free (given I stay in the contract for 3 years, which I will because time flies and 3 years is like next week nowadays), and it was a bit difficult to avoid the appeal of a top of the line, ready-to-go phone.</p>
+<h3 id="phone-choice">Phone Choice</h3>
+<p>Unfortunately, I wasn&rsquo;t able to use that phone because Verizon locks the bootloader, and bootloader access is needed to upload the GraphneOS software. So, I bought a Pixel 10a and put GrapheneOS on it. There are two options for putting GraphneOS on your phone: command line or web installer. I opted for the web installer. <a href="https://grapheneos.org/install/web" title="link to GrapheneOS web installer instructions">The instructions</a> were clear and concise, and the whole process took roughly 30 minutes. Pretty quick, and quite easy.</p>
+<h3 id="esim-issue">eSIM issue</h3>
+<p>After that came the whole eSIM business, and having my wireless provider transfer my line to the new device via the IMEI number. That had a bit of a hiccup. It turns out that on new Pixels like my 10a, the SIM management interface somtimes doesn&rsquo;t get properly initiated. So what happened is that the rep took my IMEI number to my new 10a, and tried to move the line to that phone, but had no luck. She was at a loss of suggestions, so I told her I&rsquo;d do a little research and get back to her.</p>
+<p>It turns out that if you temporarily insert a physical SIM card into a new Pixel phone that is having this issue, it will initiate the SIM management interface, which hadn&rsquo;t properly initiated with my installation. That did the trick in my situation, and then my wireless carrier was able to move my line to my new Pixel 10a.</p>
+<h3 id="experience">Experience</h3>
+<p>I&rsquo;ve had Graphene OS on my phone for a few days now, and it&rsquo;s great! I&rsquo;m still exploring some of the features, but so far, it&rsquo;s really buttoned up and performing perfectly. I&rsquo;m being mindful of apps that I&rsquo;m putting on my phone, and how I do so. My approach:</p>
+<ul>
+<li><em>No more Google apps or Instagram except for <a href="https://grapheneos.org/usage#sandboxed-google-play" title="link to Graphne OS doc on sandboxed Google Play">sandboxed version of Google Play</a></em></li>
+<li><em>See if I can find apk file, and download directly</em></li>
+<li><em>If not, check F-Droid for download</em></li>
+<li><em>If not found on F-Droid, download from sandboxed Google Play</em></li>
+</ul>
+
+        
+    </div>
+
+    <div class="prev-next">
+        
+            
+                <nav aria-label="Post navigation" class="post-navigation">
+    
+    <div class="prev-post">
+        <p>
+            <a href="/stop-shopping/">
+                &#8592;
+                Previous:
+                Stop Shopping
+            </a>
+        </p>
+        <p class="prev-post-date">
+            October 31, 2026
+        </p>
+    </div>
+    
+
+    
+    <div class="next-post">
+        <p>
+            <a href="/codepen-on-hugo/">
+                Next:
+                Adding Codepen Pens to Hugo Posts
+                &#8594;
+            </a>
+        </p>
+            <p class="next-post-date">
+                November 10, 2026
+            </p>
+    </div>
+    
+</nav>
+
+            
+        
+    </div>
+
+    
+    
+    
+</div>
+
+
+
+    
+
+
+
+
+
+        </main><footer class="footer">
+    
+    
+
+    
+
+    
+
+    
+     <span>
+        Made with &#9749;&#65039; using <a target="_blank" href="https://github.com/gokarna-theme/gokarna-hugo">Gokarna</a>
+    </span>
+</footer>
+</body>
+</html>
