@@ -28,10 +28,14 @@
     </ul>
 </div>
 {{ end }}
-<div class="lastfm-home">
-    {{ partial "lastfm.html" . }}
-</div>
-
+<iframe
+  src="https://yelof3.github.io/listenbrainz-widget/listenbrainz-now-playing.html"
+  width="380"
+  height="110"
+  style="border:none; border-radius:20px; overflow:hidden;"
+  title="Now Playing on ListenBrainz"
+  loading="lazy">
+</iframe>
 {{ if (or
     (and (fileExists "content/_index.md") .Content)
     (fileExists "content/index-about.md")) }}

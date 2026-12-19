@@ -172,4 +172,13 @@ a {
   text-align: left;
 }
 
-
+iframe[title="Now Playing on ListenBrainz"]{
+  display:block;
+  margin:0 auto;
+  width:380px;
+  max-width:100%;
+  height:110px;
+  border:none;
+  border-radius:20px;
+  overflow:hidden;
+}

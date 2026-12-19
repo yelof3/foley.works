@@ -41,7 +41,7 @@ So, I’ve been degoogling! Here’s where I’ve moved my business so far:
 - *Gmail -> Protonmail*
 - *Google Docs -> Proton Drive*
 - *Google Drive -> Proton Drive*
-- ~~*Google Maps -> Open Street Maps*~~ *help!*
+- *Google Maps -> GraphHopper*
 - *Google Keep -> Notesnook*
 - *Google Weather -> Breezy*
 - *Google Search -> Duckduckgo*
@@ -50,8 +50,8 @@ So, I’ve been degoogling! Here’s where I’ve moved my business so far:
 - *Google Authenticator -> Aegis*
 - *Google Chrome -> Firefox -> Vivaldi*
 - *Google Play -> F-Droid*
-- *Google Android -> Graphene OS*
-- *to be continued..*
+- *Google Android -> [Graphene OS!](https://foley.works/graphene-os "link to Graphene OS page")*
+- ~~*to be continued..*~~ *I think this could be it?*
 
 I invite you to join me, if you find yourself over-reliant on Google products and with the same concerns that I’ve had.
 

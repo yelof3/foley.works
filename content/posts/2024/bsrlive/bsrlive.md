@@ -39,4 +39,4 @@ There were numerous other reasons why it was clear my time at BSR was over, but 
 ## Good Memories
 I have so many good memories and lasting friendships that resulted from volunteering at BSR Live over the years. I'll have to scrape an old drive for some better images, but here are a few to get started. 
 
-![bsr-live](/images/greg-stairs-closeup.jpg)
+<img src="/images/greg-stairs-closeup.jpg" alt="catwalk stairs near BSR Live studio" width="700" height="700">

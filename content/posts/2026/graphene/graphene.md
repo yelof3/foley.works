@@ -1,6 +1,6 @@
 ---
 title: Graphene OS
-date: 2026-11-10T05:47:16.616Z
+date: 2026-12-17
 description: My degoogling intensifies! A quick breakdown of my experience deploying Graphene OS
 image: /images/movingblocks.png
 type: post
@@ -19,7 +19,7 @@ keywords:
 ## Goodbye Adroid OS, Hello Graphene OS!
 <img src="/images/graphene-os-boot.jpg" alt="Graphene OS screen while booting up" width="700" height="700">
 
-You might be wondering why that image is so poor. The reason is because the picture was taken from my smashed up Pixel 3a. 
+You might be wondering why that image is so poor. The reason is because the picture was taken from my smashed up Pixel 3a. It had a good run!
 
 Anyway, here's a bit from their website: 
 > *[GrapheneOS](https://grapheneos.org "link to graphene os website") is a privacy and security focused mobile OS with Android app compatibility developed as a non-profit open source project. It's focused on the research and development of privacy and security technology including substantial improvements to sandboxing, exploit mitigations and the permission model. It was founded in 2014 and was formerly known as CopperheadOS.*
