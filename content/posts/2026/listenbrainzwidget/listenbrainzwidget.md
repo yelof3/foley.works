@@ -7,6 +7,7 @@ type: post
 tags:
     - listenbrainz
     - music
+    - blog
 url: /listenbrainz-widget
 draft: false
 keywords:
