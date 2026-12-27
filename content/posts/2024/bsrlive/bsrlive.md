@@ -7,6 +7,7 @@ type: post
 tags:
     - blog
     - providence
+    - music
 url: /bsr-live
 keywords:
     - bsr live

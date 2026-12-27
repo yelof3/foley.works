@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en"><head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <style>
+        :root {
+            --accent-color: #6666ff;
+            --font-size: 1.1rem;
+        }
+    </style>
+
+    
+    
+    
+    
+    
+    
+
+    
+    <title>Listenbrainz Widget</title>
+    <meta name="description" content="A recent move from last.fm to Listenbrainz required a new widget. I ended up customizing my own.">
+    <meta name="keywords" content='listenbrainz, music'>
+
+    <meta property="og:url" content="http://localhost:1313/listenbrainz-widget/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Listenbrainz Widget">
+    <meta property="og:description" content="A recent move from last.fm to Listenbrainz required a new widget. I ended up customizing my own.">
+    <meta property="og:image" content="http://localhost:1313/images/listenbrainzwidget5.png">
+    <meta property="og:image:secure_url" content="http://localhost:1313/images/listenbrainzwidget5.png">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Listenbrainz Widget">
+    <meta name="twitter:description" content="A recent move from last.fm to Listenbrainz required a new widget. I ended up customizing my own.">
+    <meta property="twitter:domain" content="http://localhost:1313/listenbrainz-widget/">
+    <meta property="twitter:url" content="http://localhost:1313/listenbrainz-widget/">
+    <meta name="twitter:image" content="http://localhost:1313/images/listenbrainzwidget5.png">
+
+    
+    <link rel="canonical" href="http://localhost:1313/listenbrainz-widget/">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    
+    
+    <link rel="stylesheet" type="text/css" href="/css/normalize.min.css" media="print">
+
+    
+    <link rel="stylesheet" type="text/css" href="/css/main.min.css">
+
+    
+    <link id="dark-theme" rel="stylesheet" href="/css/dark.min.css">
+
+    
+    <script src="/js/bundle.min.70293498aa96b2dbb767ec11a622eb2266d8fc37a0fff88233a82952e3c72b15.js" integrity="sha256-cCk0mKqWstu3Z&#43;wRpiLrImbY/Deg//iCM6gpUuPHKxU="></script>
+
+    
+    
+
+<script type="text/javascript">
+  window.heapReadyCb=window.heapReadyCb||[],window.heap=window.heap||[],heap.load=function(e,t){window.heap.envId=e,window.heap.clientConfig=t=t||{},window.heap.clientConfig.shouldFetchServerConfig=!1;var a=document.createElement("script");a.type="text/javascript",a.async=!0,a.src="https://cdn.us.heap-api.com/config/"+e+"/heap_config.js";var r=document.getElementsByTagName("script")[0];r.parentNode.insertBefore(a,r);var n=["init","startTracking","stopTracking","track","resetIdentity","identify","getSessionId","getUserId","getIdentity","addUserProperties","addEventProperties","removeEventProperty","clearEventProperties","addAccountProperties","addAdapter","addTransformer","addTransformerFn","onReady","addPageviewProperties","removePageviewProperty","clearPageviewProperties","trackPageview"],i=function(e){return function(){var t=Array.prototype.slice.call(arguments,0);window.heapReadyCb.push({name:e,fn:function(){heap[e]&&heap[e].apply(heap,t)}})}};for(var p=0;p<n.length;p++)heap[n[p]]=i(n[p])};
+  heap.load("3635405329");
+</script>  
+</head>
+
+
+<link rel="stylesheet" href="http://localhost:1313/css/custom.css">
+<body>
+        <script>
+            
+            setThemeByUserPref();
+        </script><header class="header">
+    <nav class="header-nav">
+
+        
+        <div class="avatar">
+            <a href="http://localhost:1313/">
+                <img src='/images/orangephoto.jpg' alt="avatar">
+            </a>
+        </div>
+        
+
+        <div class="nav-title">
+            <a class="nav-brand" href="http://localhost:1313/">foley.works</a>
+        </div>
+
+        <div class="nav-links">
+            
+            <div class="nav-link">
+                <a href="http://localhost:1313/" aria-label="" > Home </a>
+            </div>
+            
+            <div class="nav-link">
+                <a href="http://localhost:1313/about" aria-label="" > About </a>
+            </div>
+            
+            <div class="nav-link">
+                <a href="http://localhost:1313/music/" aria-label="" > Music </a>
+            </div>
+            
+            <div class="nav-link">
+                <a href="http://localhost:1313/electronics/" aria-label="" > Electronics </a>
+            </div>
+            
+            <div class="nav-link">
+                <a href="http://localhost:1313/posts/" aria-label="" > Posts </a>
+            </div>
+            
+            <div class="nav-link">
+                <a href="http://localhost:1313/tags/" aria-label="" > Tags/Links </a>
+            </div>
+            
+            <div class="nav-link">
+                <a href="http://localhost:1313/posts/index.xml" aria-label="" ><span data-feather='rss'></span>  </a>
+            </div>
+            
+
+            <span class="nav-icons-divider"></span>
+            <div class="nav-link dark-theme-toggle">
+                <span class="sr-only dark-theme-toggle-screen-reader-target">theme</span>
+                <a aria-hidden="true" role="switch">
+                    <span class="theme-toggle-icon" data-feather="moon"></span>
+                </a>
+            </div>
+
+            <div class="nav-link" id="hamburger-menu-toggle">
+                <span class="sr-only hamburger-menu-toggle-screen-reader-target">menu</span>
+                <a aria-checked="false" aria-labelledby="hamburger-menu-toggle" id="hamburger-menu-toggle-target" role="switch">
+                    <span data-feather="menu"></span>
+                </a>
+            </div>
+
+            
+            <ul class="nav-hamburger-list visibility-hidden">
+                
+                <li class="nav-item">
+                    <a href="http://localhost:1313/" > Home </a>
+                </li>
+                
+                <li class="nav-item">
+                    <a href="http://localhost:1313/about" > About </a>
+                </li>
+                
+                <li class="nav-item">
+                    <a href="http://localhost:1313/music/" > Music </a>
+                </li>
+                
+                <li class="nav-item">
+                    <a href="http://localhost:1313/electronics/" > Electronics </a>
+                </li>
+                
+                <li class="nav-item">
+                    <a href="http://localhost:1313/posts/" > Posts </a>
+                </li>
+                
+                <li class="nav-item">
+                    <a href="http://localhost:1313/tags/" > Tags/Links </a>
+                </li>
+                
+                <li class="nav-item">
+                    <a href="http://localhost:1313/posts/index.xml" ><span data-feather='rss'></span>  </a>
+                </li>
+                
+                <li class="nav-item dark-theme-toggle">
+                    <span class="sr-only dark-theme-toggle-screen-reader-target">theme</span>
+                    <a role="switch">
+                        <span class="theme-toggle-icon" data-feather="moon"></span>
+                    </a>
+                </li>
+            </ul>
+
+        </div>
+    </nav>
+</header>
+<main id="content">
+    <div class="post container">
+    <div class="post-header-section">
+        <h1>Listenbrainz Widget</h1>
+
+        
+
+        
+	
+	
+	
+	
+        
+
+	
+
+	
+
+	
+          <small role="doc-subtitle">A recent move from last.fm to Listenbrainz required a new widget. I ended up customizing my own.</small>
+	
+
+	
+          <p class="post-date">
+              
+
+              December 26, 2026
+
+              
+          </p>
+	
+
+        <ul class="post-tags">
+          
+           
+             <li class="post-tag"><a href="http://localhost:1313/tags/listenbrainz">listenbrainz</a></li>
+           
+         
+           
+             <li class="post-tag"><a href="http://localhost:1313/tags/music">music</a></li>
+           
+         
+        </ul>
+    </div>
+
+    <div class="post-content">
+        <h2 id="goodbye-lastfm-hello-listenbrainz">Goodbye Last.fm, Hello ListenBrainz!</h2>
+<p>Earlier in the year I learned from a Mastodon friend about ListenBrainz as an alternative of Last.fm. Having just got back into using Last.fm for scrobbling, I didn&rsquo;t think much of it, but as the months went on, I ended up learning a bit more about ListenBrainz, and the larger MetaBrainz family of tools. Not only do I like the opensource nature of the project, but they&rsquo;ve also got a <a href="https://listenbrainz.org/about/" title="link to Listenbrainz about page">list of goals (and ant-goals)</a> that are easy to get behind.</p>
+<p>So I recently made the switch, and that meant finding a new &rsquo;now playing&rsquo; widget solution. Here&rsquo;s my <a href="https://yelof3.github.io/listenbrainz-widget/index.html" title="link to github pages landing page for my Listenbrains widget project">final-ish, mnml solution</a>. And here&rsquo;s a screenshot of the widget in action.</p>
+<img src="/images/listenbrainzwidget5.jpg" alt="screenshot of Listenbrainz widget" class="no-radius">
+<h2 id="my-process">My Process</h2>
+<p>Once I realized that I wanted to use Listenbrainz for scrobbling, I set out to look for an adequate &rsquo;now playing&rsquo; widget that I could employ on this site. After trying two insufficient ones, I came across a widget from the same Mastodon friend- in organic search results! And sure enough, his widget would do the trick.</p>
+<h2 id="fork">Fork</h2>
+<p>I decided to fork the project for a few reasons. First, I wanted to make some significant design changes to the widget, so that it more closely resembled the Last.fm widget that I was uisng and was quite fond of, design wise. Secondly, this setup had an issue with scrobbles coming across through Volumio plays, where the artwork was taking quite a long time to populte, if at all.</p>
+<h2 id="the-fix">The Fix</h2>
+<p>To address the delayed artwork lookup or no match situation in the MusicBrainz database, I made a few changes to the original project.</p>
+<p>First, I moved the MusicBrainz search to the back, behind a ListenBrainz lookup, which is faster and not rate-limited like the MusicBrainz public search. ListenBrainz has its own metadata lookup endpoint, /1/metadata/lookup/, which takes an artist and recording name and returns the matched release. It&rsquo;s much more tolerant of frequent requests than the MusicBrainz search.</p>
+<p>Second, as a failsafe for the ListenBrainz lookup, I used Apple&rsquo;s iTunes Search API as a backup to ListenBrainz queries. It needs no token or account, and tolerates messy titles well (yep, my collection still has a few). The widget would search it after the ListenBrainz attempts fail. If the first search finds nothing, it tries again with the title alone and then with the artist and album. A result is only used if the artist matches, along with either the track title or, in the final search, the album.</p>
+<p>Musicbrainz queries, which were the primary method for pulling in album artwork on the original project, is now the 3rd, often unused method, as the ListenBrainz and Itunes lookups usually take care of the job before it gets to that point.</p>
+<p>Here&rsquo;s a look at the widget when I&rsquo;m not currently listening to music, and the widget is &lsquo;sleeping&rsquo;.</p>
+<img src="/images/listenbrainzwidget6.jpg" alt="screenshot of Listenbrainz widget" class="no-radius">
+
+        
+    </div>
+
+    <div class="prev-next">
+        
+            
+                <nav aria-label="Post navigation" class="post-navigation">
+    
+    <div class="prev-post">
+        <p>
+            <a href="/graphene-os/">
+                &#8592;
+                Previous:
+                Graphene OS
+            </a>
+        </p>
+        <p class="prev-post-date">
+            December 17, 2026
+        </p>
+    </div>
+    
+
+    
+</nav>
+
+            
+        
+    </div>
+
+    
+    
+    
+</div>
+
+
+
+    
+
+
+
+
+
+        </main><footer class="footer">
+    
+    
+
+    
+
+    
+
+    
+     <span>
+        Made with &#9749;&#65039; using <a target="_blank" href="https://github.com/gokarna-theme/gokarna-hugo">Gokarna</a>
+    </span>
+</footer>
+</body>
+</html>
