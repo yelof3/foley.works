@@ -21,9 +21,16 @@ keywords:
 ## Goodbye Last.fm, Hello ListenBrainz!
 Earlier in the year I learned from a Mastodon friend about ListenBrainz as an alternative of Last.fm. Having just got back into using Last.fm for scrobbling, I didn't think much of it, but as the months went on, I ended up learning a bit more about ListenBrainz, and the larger MetaBrainz family of tools. Not only do I like the opensource nature of the project, but they've also got a [list of goals (and ant-goals)](https://listenbrainz.org/about/ "link to Listenbrainz about page") that are easy to get behind. 
 
-So I recently made the switch, and that meant finding a new 'now playing' widget solution. Here's my [final-ish, mnml solution](https://yelof3.github.io/listenbrainz-widget/index.html "link to github pages landing page for my Listenbrains widget project"). And here's a screenshot of the widget in action.
+So I recently made the switch, and that meant finding a new 'now playing' widget solution. Here's my [final-ish, mnml solution](https://yelof3.github.io/listenbrainz-widget/index.html "link to github pages landing page for my Listenbrains widget project"). And here's the widget in action.
 
-<img src="/images/listenbrainzwidget5.jpg" alt="screenshot of Listenbrainz widget" class="no-radius">
+<iframe
+  src="https://yelof3.github.io/listenbrainz-widget/listenbrainz-now-playing.html"
+  width="460"
+  height="110"
+  style="border:none; margin-left:0; border-radius:20px; overflow:hidden;"
+  title="Now Playing on ListenBrainz"
+  loading="lazy">
+</iframe>
 
 ## My Process
 Once I realized that I wanted to use Listenbrainz for scrobbling, I set out to look for an adequate 'now playing' widget that I could employ on this site. After trying two insufficient ones, I came across a widget from the same Mastodon friend- in organic search results! And sure enough, his widget would do the trick. 
