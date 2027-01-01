@@ -9,11 +9,18 @@
     <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/tags/music/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Listenbrainz Widget</title>
+      <title>ListenBrainz Widget</title>
       <link>http://localhost:1313/listenbrainz-widget/</link>
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/listenbrainz-widget/</guid>
-      <description>&lt;h2 id=&#34;goodbye-lastfm-hello-listenbrainz&#34;&gt;Goodbye Last.fm, Hello Listenbrainz!&lt;/h2&gt;&#xA;&lt;p&gt;Earlier in the year I learned from a Mastodon friend about Listenbrainz as an alternative of Last.fm. Having just got back into using Last.fm for scrobbling, I didn&amp;rsquo;t think much of it, but as the months went on, I ended up learning a bit more about Listenbrainz, and the larger Metabrainz family of tools. Not only do I like the opensource nature of the project, but they&amp;rsquo;ve also got a &lt;a href=&#34;https://listenbrainz.org/about/&#34; title=&#34;link to Listenbrainz about page&#34;&gt;list of goals (and ant-goals)&lt;/a&gt; that are easy to get behind.&lt;/p&gt;</description>
+      <description>&lt;h2 id=&#34;goodbye-lastfm-hello-listenbrainz&#34;&gt;Goodbye Last.fm, Hello ListenBrainz!&lt;/h2&gt;&#xA;&lt;p&gt;Earlier in the year I learned from a Mastodon friend about ListenBrainz as an alternative of Last.fm. Having just got back into using Last.fm for scrobbling, I didn&amp;rsquo;t think much of it, but as the months went on, I ended up learning a bit more about ListenBrainz, and the larger MetaBrainz family of tools. Not only do I like the opensource nature of the project, but they&amp;rsquo;ve also got a &lt;a href=&#34;https://listenbrainz.org/about/&#34; title=&#34;link to Listenbrainz about page&#34;&gt;list of goals (and ant-goals)&lt;/a&gt; that are easy to get behind.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BSR Live</title>
+      <link>http://localhost:1313/bsr-live/</link>
+      <pubDate>Sat, 03 Feb 2024 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/bsr-live/</guid>
+      <description>&lt;p&gt;With bittersweet emotions, after 12 years of DJing/programming, I recently left Brown Student and Community Radio, aka BSR Live.&lt;/p&gt;&#xA;&lt;p&gt;The BSR that I joined in 2010 was a freeform radio force to be reckoned with. We had a full 7-day schedule with a truly diverse collection of shows: K-pop, film music, experimental, an Atheism show, psychedelic folk, new classical, live electronic mix shows, a show about local Providence music, punk..the list goes on.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

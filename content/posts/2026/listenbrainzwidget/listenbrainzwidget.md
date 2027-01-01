@@ -2,7 +2,7 @@
 title: ListenBrainz Widget
 date: 2026-12-26
 description: A recent move from last.fm to Listenbrainz required a new widget. I ended up customizing my own.
-image: /images/listenbrainzwidget5.png
+image: /images/listenbrainzwidget.png
 type: post
 tags:
     - listenbrainz
