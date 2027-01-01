@@ -3,7 +3,7 @@ title: M-Vave FM-1 Synth
 date: 2027-01-01
 description: Starting off 2027 with some audio firmware hacking goals
 image: /images/movingblocks.png
-type: post
+type: draft
 tags:
     - GrapheneOS
     - blog
